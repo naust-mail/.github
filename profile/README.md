@@ -1,13 +1,26 @@
 # Naust
 
-A self-hosted email platform designed for ownership and simplicity. Deploy on bare metal or Docker with a single command: mail delivery, spam filtering, DNS, TLS, calendars, contacts, and webmail managed from one admin panel.
+A self-hosted email platform inspired by the simplicity of Mail-in-a-Box,
+forked and extensively rewritten with modern tooling, a Go-based architecture,
+and a focus on ownership and automation.
+
+Deploy on bare metal or Docker with a single command: mail delivery, spam
+filtering, DNS, TLS, calendars, contacts, and webmail managed from one admin
+panel.
 
 ## Projects
 
-- **[naust](https://github.com/naust-mail/naust)** - the core mail server, including provisioning, the Go control-plane daemon, and administration UI.
+- **[naust](https://github.com/naust-mail/naust)** - the core mail platform, including provisioning, mail services, DNS/TLS automation, the Go control-plane daemon, and administration UI.
 - **[naust-docs](https://github.com/naust-mail/naust-docs)** - documentation and the website at [naust.email](https://naust.email).
-- **[naust-jmap](https://github.com/naust-mail/naust-jmap)** - a Go-native JMAP server runtime and framework.
-- **[rav](https://github.com/naust-mail/rav)** - the bundled webmail client.
+- **[rav](https://github.com/naust-mail/rav)** - the primary webmail client for Naust.
+- **[naust-jmap](https://github.com/naust-mail/naust-jmap)** - a pre-release Go-native runtime for building JMAP servers.
+
+## Status
+
+Naust is under active development. The core platform is functional and
+deployable today, while Naust-JMAP is a pre-release Go-native JMAP runtime
+under active development. See the documentation for supported deployment paths
+and current limitations.
 
 ## Getting started
 
